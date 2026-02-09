@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.navbar {
+    background: #1f2937;
+    padding: 12px 24px;
+    color: white;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    padding: 0;
+    margin: 8px 0 0;
+}
+
+.nav-menu a {
+    color: #d1d5db;
+    text-decoration: none;
+}
+
+.nav-menu a.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.container {
+    padding: 24px;
+}
+
+.card {
+    background: white;
+    padding: 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}

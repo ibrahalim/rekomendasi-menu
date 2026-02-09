@@ -1,0 +1,37 @@
+.navbar {
+    background: #111827;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 4px;
+}
+
+.nav-menu li a:hover {
+    color: #ffffff;
+}
+
+.nav-menu li a.active {
+    color: #22c55e;
+    border-bottom: 2px solid #22c55e;
+}
